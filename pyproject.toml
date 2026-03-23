@@ -1,0 +1,34 @@
+[build-system]
+requires = ["hatchling>=1.21.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "microsearch-mcp"
+version = "0.2.0"
+description = "Generic MicroSearch BDH MCP server: ingest, preview, retrieve, MCP handoff — multi-iteration disk store."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "Abhinav Allam" }]
+keywords = ["mcp", "rag", "microsearch", "bdh", "lexical-retrieval"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+]
+
+dependencies = []
+
+[project.optional-dependencies]
+http = ["fastapi>=0.100.0", "uvicorn[standard]>=0.22.0"]
+dev = ["ruff>=0.3.0"]
+
+[project.scripts]
+microsearch-mcp = "microsearch_mcp.cli:main"
+
+[tool.hatch.build.targets.sdist]
+include = ["microsearch_mcp", "README.md", "LICENSE", "examples"]

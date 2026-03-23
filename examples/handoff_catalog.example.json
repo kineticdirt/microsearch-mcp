@@ -1,0 +1,10 @@
+{
+  "tools": [
+    {
+      "tool": "getJiraIssue",
+      "keywords": ["jira", "ticket"],
+      "arguments_hints": { "issueKey": "<KEY>" },
+      "when": "Single issue by key."
+    }
+  ]
+}
