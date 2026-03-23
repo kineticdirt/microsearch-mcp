@@ -83,15 +83,9 @@ python -m microsearch_mcp serve http --host 127.0.0.1 --port 8777
 
 `POST /mcp` — JSON-RPC: `initialize`, `tools/list`, `tools/call` (same pattern as many sample MCP HTTP servers).
 
-## Publish to GitHub (maintainer)
+## Repository
 
-```bash
-cd microsearch-mcp
-gh auth login   # if you see HTTP 401 from gh
-gh repo create kineticdirt/microsearch-mcp --public --source=. --remote=origin --push
-```
-
-If the repo already exists: `git remote add origin https://github.com/kineticdirt/microsearch-mcp.git` then `git push -u origin main`.
+**https://github.com/kineticdirt/microsearch-mcp**
 
 ## Batch file ingest (CLI)
 
