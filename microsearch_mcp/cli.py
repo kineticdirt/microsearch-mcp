@@ -102,12 +102,9 @@ def main() -> None:
             except ImportError:
                 print("HTTP server needs: pip install 'microsearch-mcp[http]'", file=sys.stderr)
                 sys.exit(1)
-            uvicorn.run(
-                "microsearch_mcp.http_app:app",
-                host=args.host,
-                port=args.port,
-                factory=False,
-            )
+            from microsearch_mcp.http_app import create_app
+
+            uvicorn.run(create_app, host=args.host, port=args.port, factory=True)
         return
 
     if args.cmd == "ingest-files":

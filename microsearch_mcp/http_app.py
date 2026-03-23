@@ -33,6 +33,3 @@ def create_app():
         return {"ok": True, "server": SERVER_NAME}
 
     return app
-
-
-app = create_app()
